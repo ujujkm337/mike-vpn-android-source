@@ -1,0 +1,2 @@
+# Copy to local.properties on the build machine and set sdk.dir.
+# sdk.dir=/absolute/path/to/Android/Sdk

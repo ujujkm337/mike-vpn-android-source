@@ -1,0 +1,5 @@
+Mike VPN includes AndroidLibXrayLite/libv2ray.aar (LGPL-3.0) with Xray-core (MPL-2.0), using the upstream v26.10.31 release at https://github.com/2dust/AndroidLibXrayLite/releases/download/v26.10.31/libv2ray.aar. The build verifies the AAR by SHA-256; a compatible modified AAR can be substituted when rebuilding the app. See the source project and THIRD_PARTY_NOTICES.md.
+
+The app downloads the HaGeZi DNS Blocklists Multi Normal list at runtime from https://github.com/hagezi/dns-blocklists. The data list is licensed under GPL-3.0, is not bundled in the APK, is cached locally, and is refreshed at most once per day.
+
+Compose, AndroidX, Gson, Kotlin Coroutines and the Gradle Wrapper are under Apache License 2.0. Full license texts are provided in this folder.

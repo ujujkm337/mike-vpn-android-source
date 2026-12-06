@@ -1,0 +1,35 @@
+# Gradle / Android build outputs
+.gradle/
+**/build/
+.kotlinc/
+
+# Machine-local Android SDK configuration
+local.properties
+
+# IDE / OS files
+*.iml
+.idea/
+.DS_Store
+
+# Signing material, credentials, and sensitive local config
+*.jks
+*.keystore
+signing.properties
+secrets.properties
+key.properties
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+
+# Build-time binary dependency and generated deliverables
+app/libs/
+deliverables/
+*.apk
+*.aab
+*.aar
+*.hprof
+*.log
